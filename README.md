@@ -1,11 +1,11 @@
 # WiFi Printer Switcher — Downloads
 
-**Latest version: 1.9.0**
+**Latest version: 1.10.0**
 
-- [Download the guided installer (.pkg)](https://github.com/mgbrac/WiFiPrinterSwitcher-Releases/releases/download/v1.9.0/WiFiPrinterSwitcher-Installer-Completo-v1.9.0.pkg)
-- [Download the disk image (.dmg)](https://github.com/mgbrac/WiFiPrinterSwitcher-Releases/releases/download/v1.9.0/WiFiPrinterSwitcher-Installer-v1.9.0.dmg)
-- [Installation instructions — Italian, English, French](https://github.com/mgbrac/WiFiPrinterSwitcher-Releases/releases/download/v1.9.0/README-Installazione-v1.9.0.txt)
-- [All files and release notes](https://github.com/mgbrac/WiFiPrinterSwitcher-Releases/releases/tag/v1.9.0)
+- [Download the guided installer (.pkg)](https://github.com/mgbrac/WiFiPrinterSwitcher-Releases/releases/download/v1.10.0/WiFiPrinterSwitcher-Installer-Completo-v1.10.0.pkg)
+- [Download the disk image (.dmg)](https://github.com/mgbrac/WiFiPrinterSwitcher-Releases/releases/download/v1.10.0/WiFiPrinterSwitcher-Installer-v1.10.0.dmg)
+- [Installation instructions — Italian, English, French](https://github.com/mgbrac/WiFiPrinterSwitcher-Releases/releases/download/v1.10.0/README-Installazione-v1.10.0.txt)
+- [All files and release notes](https://github.com/mgbrac/WiFiPrinterSwitcher-Releases/releases/tag/v1.10.0)
 
 WiFi Printer Switcher changes the default printer based on the connected Wi-Fi network, helping prevent print jobs from going to a disconnected printer or one at a previous location.
 
